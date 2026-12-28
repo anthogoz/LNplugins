@@ -24,6 +24,16 @@ Latency: none.
 
 [Download](https://github.com/anthogoz/LNcleaner/releases) · [Read more](https://github.com/anthogoz/LNcleaner) · [Give feedback](https://github.com/anthogoz/LNcleaner/issues/new/choose)
 
+## LNvox
+
+Evens out a vocal so every word stays in front, with one slider.
+
+<a href="https://github.com/anthogoz/LNvox"><img src="images/lnvox.png" width="240" alt="LNvox main screen"></a>
+
+Latency: none.
+
+[Download](https://github.com/anthogoz/LNvox/releases) · [Read more](https://github.com/anthogoz/LNvox) · [Give feedback](https://github.com/anthogoz/LNvox/issues/new/choose)
+
 ## Where they run
 
 | | Formats |
